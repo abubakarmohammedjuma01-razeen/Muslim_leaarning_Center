@@ -508,3 +508,346 @@ a {
     color: #126b45;
     font-weight: 700;
 }
+
+/* ================================
+   LESSON HEADER
+================================ */
+
+.lesson-header {
+    background: #f3f8f5;
+    padding: 45px 0;
+}
+
+.back-link {
+    color: #126b45;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.lesson-header-content {
+    margin-top: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 40px;
+}
+
+.lesson-label {
+    color: #126b45;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.lesson-header h1 {
+    margin-top: 12px;
+    font-size: clamp(38px, 5vw, 55px);
+    line-height: 1.1;
+}
+
+.lesson-header p {
+    margin-top: 10px;
+    color: #68736d;
+}
+
+
+/* ================================
+   LESSON PROGRESS
+================================ */
+
+.lesson-progress {
+    width: 280px;
+}
+
+.lesson-progress > span {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.lesson-progress small {
+    display: block;
+    margin-top: 7px;
+    color: #68736d;
+}
+
+
+/* ================================
+   LESSON SECTION
+================================ */
+
+.lesson-section {
+    padding: 70px 0;
+}
+
+.lesson-layout {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 60px;
+}
+
+.lesson-content {
+    max-width: 800px;
+}
+
+.lesson-block {
+    margin-bottom: 55px;
+}
+
+.lesson-block h2 {
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.lesson-block p {
+    margin-bottom: 18px;
+    color: #4f5d55;
+    font-size: 16px;
+}
+
+
+/* ================================
+   ARABIC VERSE
+================================ */
+
+.arabic-block {
+    padding: 40px 30px;
+    background: #f3f8f5;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.content-label {
+    color: #126b45;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.arabic-verse {
+    margin: 25px 0;
+    font-family: "Times New Roman", serif;
+    font-size: 38px;
+    line-height: 2;
+    direction: rtl;
+    color: #126b45;
+}
+
+.translation {
+    font-style: italic;
+}
+
+.reference {
+    color: #126b45;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+
+/* ================================
+   FIVE PILLARS
+================================ */
+
+.pillars-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.pillar {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 18px;
+    border: 1px solid #e2eae5;
+    border-radius: 12px;
+}
+
+.pillar > span {
+    min-width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #edf6f1;
+    color: #126b45;
+    border-radius: 10px;
+    font-weight: 700;
+}
+
+.pillar h3 {
+    font-size: 17px;
+}
+
+.pillar p {
+    margin: 3px 0 0;
+    font-size: 14px;
+}
+
+
+/* ================================
+   KEY POINTS
+================================ */
+
+.key-points {
+    padding: 30px;
+    background: #fffaf0;
+    border-radius: 15px;
+}
+
+.key-points ul {
+    padding-left: 20px;
+}
+
+.key-points li {
+    margin: 12px 0;
+    color: #4f5d55;
+}
+
+
+/* ================================
+   LESSON COMPLETION
+================================ */
+
+.lesson-completion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 25px;
+    border: 1px solid #e2eae5;
+    border-radius: 15px;
+}
+
+.lesson-completion h3 {
+    font-size: 18px;
+}
+
+.lesson-completion p {
+    margin-top: 5px;
+    color: #68736d;
+    font-size: 14px;
+}
+
+
+/* ================================
+   LESSON NAVIGATION
+================================ */
+
+.lesson-navigation {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 35px;
+}
+
+
+/* ================================
+   LESSON SIDEBAR
+================================ */
+
+.lesson-sidebar-card {
+    position: sticky;
+    top: 100px;
+    border: 1px solid #e2eae5;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.lesson-sidebar-card h3 {
+    padding: 20px;
+    border-bottom: 1px solid #e7eee9;
+}
+
+.sidebar-lesson {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 20px;
+    border-bottom: 1px solid #e7eee9;
+}
+
+.sidebar-lesson:last-child {
+    border-bottom: none;
+}
+
+.sidebar-lesson > span {
+    min-width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f1f4f2;
+    border-radius: 8px;
+    color: #68736d;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.sidebar-lesson strong {
+    font-size: 13px;
+}
+
+.sidebar-lesson small {
+    display: block;
+    margin-top: 3px;
+    color: #126b45;
+    font-size: 11px;
+}
+
+.sidebar-lesson.active {
+    background: #f3f8f5;
+}
+
+.sidebar-lesson.active > span {
+    background: #126b45;
+    color: white;
+}
+
+
+/* ================================
+   LESSON RESPONSIVE
+================================ */
+
+@media (max-width: 900px) {
+
+    .lesson-header-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .lesson-progress {
+        width: 100%;
+    }
+
+    .lesson-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .lesson-sidebar-card {
+        position: static;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .lesson-section {
+        padding: 50px 0;
+    }
+
+    .arabic-verse {
+        font-size: 29px;
+    }
+
+    .lesson-completion {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .lesson-navigation {
+        gap: 10px;
+    }
+
+}
